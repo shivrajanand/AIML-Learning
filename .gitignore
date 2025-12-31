@@ -1,0 +1,11 @@
+# Ignore PyTorch model files
+*.pth
+
+# Python cache
+__pycache__/
+
+# Weights & Biases logs
+wandb/
+
+# Specific project directory
+/LLMfromScratch/phi2-alpaca/
